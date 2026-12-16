@@ -1,0 +1,10 @@
+{
+  // 玄言 · Ethan 的小站 — Cloudflare Workers 静态资源配置
+  // 项目名必须和 Cloudflare 后台的 Worker 名称一致
+  "name": "xuanyan",
+  "compatibility_date": "2026-12-16",
+  "assets": {
+    // 网站文件放在 public 文件夹里
+    "directory": "./public"
+  }
+}
