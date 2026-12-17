@@ -1,4 +1,4 @@
-export const PWA_AUTH_HOSTNAME = "xuanyan.loc.cc";
+export const PWA_AUTH_HOSTNAME = "app.disabled.invalid";
 
 function isLocalhost(hostname = "") {
   return hostname === "localhost" || hostname === "127.0.0.1" || hostname === "::1";
