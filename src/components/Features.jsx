@@ -15,8 +15,6 @@ const ARCHIVE_ITEMS = [
     subtitle: "项目星空",
     src: `${COS}/videos/feature-1.mp4`,
     note: "沿着星光，收集项目、工具与创作灵感。",
-    linkUrl: "/projects/",
-    linkText: "进入奇想馆",
   },
   {
     index: "02",
@@ -33,8 +31,6 @@ const ARCHIVE_ITEMS = [
     subtitle: "进入实验室",
     src: `${COS}/videos/feature-3.mp4`,
     note: "记录这个网站从想法到落地的搭建过程，也把一路上的调整与打磨慢慢收进来。",
-    linkUrl: "/build/",
-    linkText: "进入实验室",
   },
   {
     index: "04",
@@ -366,35 +362,6 @@ const Features = () => {
             </p>
           </div>
 
-          <Link to="/ai-gallery" className="ai-plaza-card group" aria-label="进入生成图广场">
-            {/* outsized index — breaks the frame */}
-            <span className="ai-plaza-card-numeral" aria-hidden="true">06</span>
-
-            {/* one rule extending from outside the card */}
-            <span className="ai-plaza-card-rule" aria-hidden="true" />
-
-            <div className="ai-plaza-card-inner">
-              <span className="ai-plaza-card-eyebrow">— Plaza</span>
-
-              <h3 className="ai-plaza-card-title">
-                生成图
-                <em>广场</em>
-              </h3>
-
-              <p className="ai-plaza-card-sub">
-                每一次提示词的落笔，<br />都留下一张可被回望的图像。
-              </p>
-            </div>
-
-            {/* asymmetric CTA pinned to bottom-right */}
-            <span className="ai-plaza-card-cta" aria-hidden="true">
-              <span>Enter</span>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round">
-                <path d="M5 12h14" />
-                <path d="M13 5l7 7-7 7" />
-              </svg>
-            </span>
-          </Link>
         </div>
 
         <ExhibitTilt className="border-hsla relative mb-7 h-96 w-full overflow-hidden rounded-[1.75rem] md:h-[65vh]">
@@ -403,8 +370,6 @@ const Features = () => {
             index="01"
             title="奇想馆"
             description="沿着星光，收集项目、工具与创作灵感，把值得尝试的想法慢慢收进来。"
-            linkUrl="/projects/"
-            linkText="进入奇想馆"
             videoPriority
           />
         </ExhibitTilt>
@@ -435,8 +400,6 @@ const Features = () => {
                 </>
               }
               description="这里收着这个网站一路搭起来的过程，页面怎么改、交互怎么调、细节怎么慢慢磨出来，都会安静记在这里。"
-              linkUrl="/build/"
-              linkText="进入实验室"
             />
           </ExhibitTilt>
 
